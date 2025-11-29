@@ -1,0 +1,40 @@
+---
+cartridge_app.storage-1-replica-0:
+  advertise_uri: localhost:3301
+  http_port: 8081
+
+cartridge_app.storage-1-replica-1:
+  advertise_uri: localhost:3302
+  http_port: 8082
+
+cartridge_app.storage-1-replica-2:
+  advertise_uri: localhost:3303
+  http_port: 8083
+
+cartridge_app.storage-2-replica-0:
+  advertise_uri: localhost:3304
+  http_port: 8084
+
+cartridge_app.storage-2-replica-1:
+  advertise_uri: localhost:3305
+  http_port: 8085
+
+cartridge_app.storage-2-replica-2:
+  advertise_uri: localhost:3306
+  http_port: 8086
+
+cartridge_app.router-1:
+  advertise_uri: localhost:3307
+  http_port: 8087
+
+cartridge_app.router-2:
+  advertise_uri: localhost:3308
+  http_port: 8088
+
+
+# Stateboard section (используется только при `cartridge start --stateboard`).
+# Это предотвращает шум "Some sections in config file ... were ignored"
+# когда stateboard запускается, так как теперь у него есть собственная секция.
+cartridge_app-stateboard:
+  listen: localhost:4401
+  password: passwd

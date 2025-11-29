@@ -1,0 +1,14 @@
+# Specify here the failover parameters that will
+# be used by the `cartridge failover setup` command
+
+fencing_enabled: false
+fencing_pause: 2
+failover_timeout: 20
+fencing_timeout: 10
+state_provider: etcd2
+mode: stateful
+etcd2_params:
+  lock_delay: 30
+  endpoints:
+    - http://localhost:2379
+  prefix: /cartridge

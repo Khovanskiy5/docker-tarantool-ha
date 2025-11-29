@@ -1,0 +1,29 @@
+router:
+  instances:
+  - router-1
+  - router-2
+  roles:
+  - failover-coordinator
+  - vshard-router
+  all_rw: false
+storage-1:
+  instances:
+  - storage-1-replica-0
+  - storage-1-replica-1
+  - storage-1-replica-2
+  roles:
+  - vshard-storage
+  - app.roles.leader_promotion
+  weight: 1
+  all_rw: false
+  vshard_group: default
+storage-2:
+  instances:
+    - storage-2-replica-0
+    - storage-2-replica-1
+    - storage-2-replica-2
+  roles:
+  - vshard-storage
+  - app.roles.leader_promotion
+  weight: 1
+  all_rw: false

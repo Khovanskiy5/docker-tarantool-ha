@@ -1,0 +1,8 @@
+---
+# Here you can specify default parameters for local running, such as:
+
+data-dir: /var/lib/tarantool/data
+log-dir: /var/lib/tarantool/log
+# data-dir: path-to-data-dir
+
+stateboard: true

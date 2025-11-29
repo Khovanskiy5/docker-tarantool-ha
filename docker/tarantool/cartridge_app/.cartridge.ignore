@@ -1,0 +1,5 @@
+# .cartridge.ignore — исключаем dev-конфиги из пакета для production, что при раскатке плейбуком кластер имел одну истину о топологии
+instances.yml
+replicasets.yml
+failover.yml
+.cartridge.yml
